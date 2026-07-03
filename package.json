@@ -1,0 +1,24 @@
+{
+  "name": "homework-10",
+  "version": "1.0.0",
+  "scripts": {
+    "test:mocha": "node --import ./node_modules/tsx/dist/esm/index.cjs ./node_modules/mocha/bin/mocha.js 'test/mocha/**/*.test.ts' --reporter spec",
+    "test:vitest": "vitest run --reporter=verbose",
+    "test": "npm run lint && npm run test:mocha && npm run test:vitest",
+    "lint": "eslint src/**/*.ts test/**/*.ts"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/chai": "^5.0.0",
+    "@types/mocha": "^10.0.0",
+    "@vitest/coverage-v8": "^3.0.0",
+    "chai": "^5.0.0",
+    "eslint": "^10.6.0",
+    "mocha": "^11.0.0",
+    "ts-node": "^10.9.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.0.0",
+    "typescript-eslint": "^8.62.1",
+    "vitest": "^3.0.0"
+  }
+}
